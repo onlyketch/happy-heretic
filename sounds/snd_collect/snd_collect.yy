@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.4052381,
+  "duration":0.4062585,
   "exportDir":"",
   "name":"snd_collect",
   "parent":{
@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_collect.wav",
-  "volume":0.3,
+  "volume":0.7,
 }
